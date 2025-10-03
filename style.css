@@ -156,3 +156,9 @@ section {
   box-sizing: border-box;
   min-height: fit-content;
 }
+
+.section-container {
+  display: flex;
+}
+
+/* PROFILE SECTION */
